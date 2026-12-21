@@ -362,11 +362,11 @@ wheels = [
 
 [[package]]
 name = "packaging"
-version = "26.0"
+version = "26.4"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/65/ee/299d360cdc32edc7d2cf530f3accf79c4fca01e96ffc950d8a52213bd8e4/packaging-26.0.tar.gz", hash = "sha256:00243ae351a257117b6a241061796684b084ed1c516a08c48a3f7e147a9d80b4", size = 143416, upload-time = "2026-01-21T20:50:39.064Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c3/75/ffb1dc0ed12352139fb4ca0e3fde4325a23e3d0f3f40efe89717bc4f557b/packaging-26.4.tar.gz", hash = "sha256:c4b671c41ddb9bf26e543c37723610d28fb6bf7affc4da17cf048d419d2c062a", size = 355877, upload-time = "2026-11-23T21:44:11.152Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/b7/b9/c538f279a4e237a006a2c98387d081e9eb060d203d8ed34467cc0f0b9b53/packaging-26.0-py3-none-any.whl", hash = "sha256:b36f1fef9334a5588b4166f8bcd26a14e521f2b55e6b9de3aaa80d3ff7a37529", size = 74366, upload-time = "2026-01-21T20:50:37.788Z" },
+    { url = "https://files.pythonhosted.org/packages/ba/7b/5504f91c9c2733f693d7759e50ede5d27119d4da7e5836c46d3b5ff81d56/packaging-26.4-py3-none-any.whl", hash = "sha256:81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2", size = 140049, upload-time = "2026-11-23T21:44:09.531Z" },
 ]
 
 [[package]]
@@ -481,14 +481,14 @@ wheels = [
 
 [[package]]
 name = "pyproject-api"
-version = "1.10.0"
+version = "1.14.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "packaging" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/45/7b/c0e1333b61d41c69e59e5366e727b18c4992688caf0de1be10b3e5265f6b/pyproject_api-1.10.0.tar.gz", hash = "sha256:40c6f2d82eebdc4afee61c773ed208c04c19db4c4a60d97f8d7be3ebc0bbb330", size = 22785, upload-time = "2025-10-09T19:12:27.21Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/f2/d8/0dd1483be29d70eea2563ef6971ad898fce9a803400ac0ce5bf6fd0f7357/pyproject_api-1.14.2.tar.gz", hash = "sha256:ca518ea59b8640691cda7dbb5ece3f3006c784a468640fc1bfa8cb18c8d9f9b3", size = 77306, upload-time = "2026-12-17T23:59:00.072Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/54/cc/cecf97be298bee2b2a37dd360618c819a2a7fd95251d8e480c1f0eb88f3b/pyproject_api-1.10.0-py3-none-any.whl", hash = "sha256:8757c41a79c0f4ab71b99abed52b97ecf66bd20b04fa59da43b5840bac105a09", size = 13218, upload-time = "2025-10-09T19:12:24.428Z" },
+    { url = "https://files.pythonhosted.org/packages/c3/e0/28e48f6bbb29ef5ba36fda1e9d486083e4f031e044650e07839698bb84ed/pyproject_api-1.14.2-py3-none-any.whl", hash = "sha256:f7d49ed7cf3ad66c11e1ad329ffedcdbbb19e602d85add8f8b87b231d8df70c2", size = 69293, upload-time = "2026-12-17T23:58:58.813Z" },
 ]
 
 [[package]]
@@ -608,13 +608,13 @@ dev = [
 requires-dist = [
     { name = "asyncpg", specifier = ">=0.32.0" },
     { name = "pydantic-settings", specifier = ">=2.16.4" },
-    { name = "sqlmodel", specifier = ">=0.0.50" },
+    { name = "sqlmodel", specifier = ">=0.0.51" },
 ]
 
 [package.metadata.requires-dev]
 dev = [
     { name = "python-semantic-release", specifier = "==10.7.0" },
-    { name = "tox", specifier = "==4.67.21" },
+    { name = "tox", specifier = "==4.70.0" },
 ]
 
 [[package]]
@@ -671,16 +671,16 @@ wheels = [
 
 [[package]]
 name = "sqlmodel"
-version = "0.0.50"
+version = "0.0.51"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pydantic" },
     { name = "sqlalchemy" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/04/6b/56dac6d06bd15f046f76edfa14eca057dc20c8781cde3df7864f744295d8/sqlmodel-0.0.50.tar.gz", hash = "sha256:8828720c5b6c397df72cdd055286846a352b614da80c1ba05ab7a57b2bb90821", size = 99272, upload-time = "2026-11-13T17:00:38.387Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c5/70/93d96b3436e7f24fe8b3dc68f7fb2fcc714d59e5923793ab0a7ca1795fbe/sqlmodel-0.0.51.tar.gz", hash = "sha256:b47f47170c3fc0e7f44a2a10931cc400c8c26adde8eebdc54601affd14cbcd4e", size = 100279, upload-time = "2026-12-16T19:28:37.101Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/5c/ad/f3f627bd500cd88f20db43693a20f7316490bfa193e1c05761a32344737f/sqlmodel-0.0.50-py3-none-any.whl", hash = "sha256:df518bc74287e1da0b0d7833cd00f55e77cb1cdc8c27bc29f77eea27acb51c1a", size = 31430, upload-time = "2026-11-13T17:00:37.146Z" },
+    { url = "https://files.pythonhosted.org/packages/58/1b/955a9b70ba56fb1160ec192681db4a5d126c462b566a9d35fa9f9f71d2cc/sqlmodel-0.0.51-py3-none-any.whl", hash = "sha256:7e30062167be6147d00c6ed8001e5017933ffcc382f4e63d13fe40704521c051", size = 32789, upload-time = "2026-12-16T19:28:36.226Z" },
 ]
 
 [[package]]
@@ -703,7 +703,7 @@ wheels = [
 
 [[package]]
 name = "tox"
-version = "4.67.21"
+version = "4.70.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cachetools" },
@@ -717,9 +717,9 @@ dependencies = [
     { name = "tomli-w" },
     { name = "virtualenv" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/27/39/797c547b42401cb303f0ffbf15c7ee99ffe1d85b41c0e882b9c60a7d5135/tox-4.67.21.tar.gz", hash = "sha256:4ba07e0fba341e3b16740fd227282bbb7098b856eafab6ee2d20140cff4d77c0", size = 522255, upload-time = "2026-12-05T20:10:39.879Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/30/df/1618ad3fbfdc3d0d63beb87318aee896be9952503777d2d0b6b833a744e4/tox-4.70.0.tar.gz", hash = "sha256:d08a8a5d0f21687d9c31ebf94ad3b95e896e5102c94d10c660139c5c5bb42cf0", size = 598064, upload-time = "2026-12-17T23:59:05.981Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/34/32/946c743dd0c451a533173dbb5f6bb9fbeaf4945ff0576ad081e18c6df00d/tox-4.67.21-py3-none-any.whl", hash = "sha256:23d38d6fdf3e63101e990d7ab96ce7dfe2b553bd49a9f1d842c06f0e96f5ca81", size = 397640, upload-time = "2026-12-05T20:10:37.915Z" },
+    { url = "https://files.pythonhosted.org/packages/18/5d/9d4bd70bc6c01100da44cbb18486255ed21c110e427bc465c8c3bd6f47cf/tox-4.70.0-py3-none-any.whl", hash = "sha256:67daf2d03ff95a457b5226445418b8f42965f67787a825bb5d61a88de65e92d9", size = 428309, upload-time = "2026-12-17T23:59:04.54Z" },
 ]
 
 [[package]]
